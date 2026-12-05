@@ -566,11 +566,10 @@ with t1:
                 
             st.info("""
             **Interpretation Guide:**
-            - **0–20 (Very Low):** Stable slope conditions with nominal soil saturation.
-            - **21–40 (Low):** Minor moisture accumulation; standard baseline monitoring.
-            - **41–60 (Moderate):** Elevated soil saturation or antecedent rainfall; stay vigilant.
-            - **61–80 (High):** Significant saturation and high precipitation; slope instability risk present.
-            - **81–100 (Very High):** Severe saturation and heavy rainfall; immediate hazard alert.
+        
+            - **0-30 (Low):** Minor moisture accumulation; standard baseline monitoring.
+            - **30-80 (Moderate):** Elevated soil saturation or antecedent rainfall; stay vigilant.
+            - **80-100 (High):** Severe saturation and heavy rainfall; immediate hazard alert.
             """)
 
     with col_b:
