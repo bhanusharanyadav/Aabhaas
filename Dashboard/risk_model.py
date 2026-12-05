@@ -19,23 +19,19 @@ def get_risk_category(score: float) -> Tuple[str, str]:
     """
     Returns (category_name, hex_color) for a risk score from 0-100.
     Categories:
-    0–20     Very Low
-    21–40    Low
-    41–60    Moderate
-    61–80    High
-    81–100   Very High
+    0–30     Very Low
+    30–70    Moderate
+    70–100   High
     """
     score = float(np.clip(score, 0, 100))
-    if score <= 20:
-        return "Very Low", "#10B981"  # Emerald
-    elif score <= 40:
-        return "Low", "#3B82F6"       # Blue
-    elif score <= 60:
-        return "Moderate", "#F59E0B"  # Amber
+    if score <= 30:
+        return " Low", "#10B981"  # Emerald
+    
     elif score <= 80:
-        return "High", "#EF4444"      # Red
+        return "Moderate", "#F59E0B"  # Amber
+    
     else:
-        return "Very High", "#8B5CF6"  # Purple/Dark Red
+        return "High", "#FF4444"  # Red
 
 
 class LandslideRiskEngine:
